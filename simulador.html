@@ -271,6 +271,12 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--mc2);box-sh
 <div id="app"></div><div id="ov"></div><div id="toast"></div>
 <script src="evdata.js"></script>
 <script>
+/* © 2026 Gabriel Torres Oviedo – PAMAVA. Todos los derechos reservados. Prohibida su copia, modificación o distribución sin autorización escrita. */
+(function(){var H=location.hostname,OK=['pamava54.github.io','localhost','127.0.0.1'];
+ if(H&&OK.indexOf(H)<0){try{document.documentElement.innerHTML='<body style="font-family:Arial,sans-serif;text-align:center;padding:50px"><h2>Copia no autorizada</h2><p>Este software es propiedad de Gabriel Torres Oviedo (PAMAVA) y esta no es su dirección oficial.<br>Versión oficial: https://pamava54.github.io/Empresa-Virtual/</p></body>'}catch(e){}throw new Error('Dominio no autorizado')}
+ document.addEventListener('DOMContentLoaded',function(){var s=document.createElement('style');s.textContent='.pv-copy{position:fixed;right:8px;bottom:4px;z-index:5;font:10px Arial,sans-serif;color:#7a8aa3;opacity:.75;pointer-events:none}@media print{.pv-copy{display:none}}';document.head.appendChild(s);var d=document.createElement('div');d.className='pv-copy';d.textContent='© 2026 Gabriel Torres Oviedo · PAMAVA · Todos los derechos reservados';document.body.appendChild(d)});
+})();
+
 const PERIODO='2026-11';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
