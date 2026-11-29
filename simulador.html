@@ -305,7 +305,7 @@ document.addEventListener('mouseover',e=>{const n=e.target.closest&&e.target.clo
 function hide(){if(el)el.style.display='none'}
 document.addEventListener('mouseout',e=>{if(!e.relatedTarget||!e.relatedTarget.closest||!e.relatedTarget.closest('.stabs button,.tabs button,.fly div,.crmenu div.c div,.side .rl'))hide()});
 document.addEventListener('click',hide,true);document.addEventListener('scroll',hide,true)})();
-const SECRET='PV-clase-7Qm4',TEACH_HASH=1490599463,NEMP=21;
+const NEMP=21;
 /* SHA-256 sin dependencias */
 const sha256=(()=>{const K=[];for(let i=2,n=0;n<64;i++){let p=1;for(let j=2;j*j<=i;j++)if(i%j==0){p=0;break}if(p){K[n++]=(Math.cbrt(i)%1*4294967296)|0}}
 return m=>{const b=new TextEncoder().encode(m),l=b.length,n=((l+9+63)>>6)<<6,w=new Uint8Array(n);w.set(b);w[l]=128;new DataView(w.buffer).setUint32(n-4,l*8,false);
@@ -317,7 +317,7 @@ h=[h[0]+a|0,h[1]+c|0,h[2]+d|0,h[3]+e|0,h[4]+f|0,h[5]+g|0,h[6]+hh|0,h[7]+j|0]}
 return h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}})();
 const PASSH=["a35dbd4c9a649c41cc3fb4f94afb7ea159f261c8c4e6305648888480586f5abb", "ee60937f705653ea27ff3b099ca56e5bd7c5836395063dfd61b09a23a10dc122", "c17ad84b06bedc47212647e78da5a4b126256292ce513f0534c8cc6d60035589", "62dfc45025173747367100cbddca6f8216714c3a598b598374a331e3ff143d2b", "4fc209dcf2372a1c7ed0ace2d3c333664a1a9b5fc034960f78daa1dafa03386f", "c47235e41fa11d5583bee57a85c5183a005ba8fc64da8a9d3735530d51cdf315", "9de89d0b7bc87bd9b88e36da929d6603ffa0b62fb596eee98f761a29e1bd74e3", "bd44e9a484f64916120d16a015a6a7447a64f19f9f8c87aac90ef1734c662484", "a96c40bb9994fc21a367a6ad960bbad70ec0136ef80b79c9e5f84afa6e448e20", "e2dae2e7c604450571ddfbdd2e3f9a790fdd95ca7e58865da3aab995a1949a55", "7946a0a9eba2528685c52ec81e0e20a174908c1ac2231217026ef9d716a55a89", "cb6a8f0a55f7d7bbb74a9549ed8a560f7401da7e2b3ace34ca9c2ab15441d4db", "f67589654160d91686898057e0ddc01e33e5bab3bc4d927222ad90466b574f34", "c679e18c76a72bdb346be0b442d6a4c03808c2630ec6f9e3821b103e8b0b0a5f", "c4f5b8f47b9eb4c0fea0c3c5cde713361c73ac1ed63337a335419b077c0231d5", "7e1bd4f5ac233331094d48230e59c8ccc721b186d927d30293e1eba46d768539", "1e60ff36a337c050ced35ed24ea76b9730ffff08cac80997b09fb39e6b0ee8f2", "24a848c7cd1c79ed9e4df2f87a0cf0af49005765ae5d623514ce09a6401c271e", "611f83a7c5c13ab37ef340b5f7238406e0d95c7940ab12bc486cde7914bda567", "47c0567c4dbc0f141e85b1b23a04f9c7f11ed816ee05978e30242bfa73c7e668", "0eb065bccb07c0d374a3dcc9a96902d5f9326e784b881274a4d8820d93bffca5"];
 const empOf=p=>PASSH.indexOf(sha256('PAMAVA|emp|'+String(p||'').trim().toUpperCase().replace(/[\s-]/g,'')))+1;
-const teachOK=p=>H('t|'+String(p||'').trim().toUpperCase()+'|'+SECRET)===TEACH_HASH;
+const teachOK=p=>false; // El acceso docente ahora es solo desde index.html (Empresa Virtual)
 const mem={};
 const ls={get(k){try{const v=localStorage.getItem(k);return v==null?(mem[k]==null?null:mem[k]):v}catch(e){return mem[k]==null?null:mem[k]}},set(k,v){mem[k]=v;try{localStorage.setItem(k,v)}catch(e){}},del(k){delete mem[k];try{localStorage.removeItem(k)}catch(e){}}};
 const users=()=>{try{return JSON.parse(ls.get('pv2_users')||'{}')}catch(e){return{}}};
