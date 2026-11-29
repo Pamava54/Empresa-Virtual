@@ -207,6 +207,64 @@ label{display:block;font-size:12px;color:var(--mut);margin:8px 0 3px}
 .pt4.used{background:#e8f2ff;border-color:var(--b500)}.pk{background:#e8f2ff;border:1px solid var(--b500);border-radius:6px;padding:0 6px;color:var(--b600);font-weight:600}
 .pt4.used:hover{background:var(--b600)!important;color:#fff}
 @media(max-width:600px){.topbar{gap:6px;padding:0 8px}.topbar .cname{display:none}.brand b{font-size:17px}.tbr{gap:4px}.tbr .gsi{width:0;display:none}.tbr .btn{padding:6px 10px;font-size:13px;white-space:nowrap}.tbr .btn.sec,.tbr .ayb{padding:6px 8px;font-size:12px;white-space:nowrap}.main,.card{max-width:100%}}
+/* ===== Diseño colorido y juvenil ===== */
+.wrap{--mc:#2767b0;--mc2:#4b9be8;--mcl:#4b9be822}
+[data-m="ini"],[data-mod="ini"]{--mc:#2767b0;--mc2:#4b9be8;--mcl:#4b9be822}
+[data-m="ven"],[data-mod="ven"]{--mc:#0f8a6b;--mc2:#2cc4a4;--mcl:#2cc4a422}
+[data-m="com"],[data-mod="com"]{--mc:#d9650a;--mc2:#f7a21b;--mcl:#f7a21b22}
+[data-m="inv"],[data-mod="inv"]{--mc:#0e7490;--mc2:#26b8d9;--mcl:#26b8d922}
+[data-m="nom"],[data-mod="nom"]{--mc:#6d28d9;--mc2:#a98bfa;--mcl:#a98bfa22}
+[data-m="con"],[data-mod="con"]{--mc:#3730a3;--mc2:#6f74f0;--mcl:#6f74f022}
+[data-m="ban"],[data-mod="ban"]{--mc:#0369a1;--mc2:#3fb3f5;--mcl:#3fb3f522}
+[data-m="act"],[data-mod="act"]{--mc:#be185d;--mc2:#f472b6;--mcl:#f472b622}
+[data-m="imp"],[data-mod="imp"]{--mc:#b91c1c;--mc2:#f87171;--mcl:#f8717122}
+[data-m="rep"],[data-mod="rep"]{--mc:#3f7a12;--mc2:#6cc04a;--mcl:#9fdc2f22}
+[data-m="ayu"],[data-mod="ayu"]{--mc:#475569;--mc2:#94a3b8;--mcl:#94a3b822}
+[data-m="usr"],[data-mod="usr"]{--mc:#a21caf;--mc2:#e879f9;--mcl:#e879f922}
+[data-m="cfg"],[data-mod="cfg"]{--mc:#334155;--mc2:#7d8da3;--mcl:#7d8da322}
+body{background:linear-gradient(160deg,#eef4ff 0%,#f6f1ff 55%,#eefaf6 100%) fixed}
+body:before{opacity:.03}
+.side{background:linear-gradient(180deg,#0a2342 0%,#1b3d7a 100%)}
+.rl i{background:linear-gradient(135deg,var(--mc),var(--mc2));width:34px;height:34px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:17px;box-shadow:0 3px 8px rgba(0,0,0,.25);transition:transform .15s}
+.rl:hover i{transform:scale(1.12) rotate(-4deg)}
+.rl.on,.rl.op{background:rgba(255,255,255,.16)!important}
+.side .rl[onclick*="portal"] i{background:rgba(255,255,255,.18)}
+.topbar{border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#2767b0,#2cc4a4,#f7a21b,#a98bfa,#f472b6) 1}
+.top{background:linear-gradient(120deg,var(--mc),var(--mc2));color:#fff;border-radius:20px;padding:20px 26px;gap:18px;justify-content:flex-start;align-items:center;position:relative;overflow:hidden;box-shadow:0 10px 24px -10px var(--mc)}
+.top:before,.top:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.14);pointer-events:none}
+.top:before{width:220px;height:220px;right:-50px;top:-90px}
+.top:after{width:130px;height:130px;right:150px;bottom:-70px}
+.top h2{color:#fff;font-size:26px;letter-spacing:.2px}
+.top .crumb,.top .emp{color:rgba(255,255,255,.88)}.top .crumb b{color:#fff}
+.mico{width:58px;height:58px;border-radius:18px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;backdrop-filter:blur(2px)}
+.stabs{background:#fff;border-radius:16px;padding:6px;box-shadow:0 4px 14px rgba(20,40,90,.08);gap:4px}
+.stabs button{border-radius:12px!important;font-weight:600}
+.stabs button:hover{background:var(--mcl)!important}
+.stabs button.on{background:linear-gradient(120deg,var(--mc),var(--mc2))!important;color:#fff!important;box-shadow:0 4px 10px -3px var(--mc)}
+.card,.crb{border:0!important;border-radius:18px!important;box-shadow:0 6px 18px rgba(30,50,110,.08)!important}
+.kpi{border:0;border-left:0;border-radius:16px;background:#fff;box-shadow:0 6px 16px rgba(30,50,110,.09);position:relative;overflow:hidden;padding:12px 14px 12px 18px}
+.kpi:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--mc),var(--mc2))}
+.kpi b{font-size:19px;color:var(--mc)}
+.tw{border:0;border-radius:14px;box-shadow:0 4px 14px rgba(30,50,110,.08)}
+.lst th,th{background:var(--mc)!important;font-size:12.5px;letter-spacing:.3px;padding:9px 10px}
+tr:hover td{background:var(--mcl)}
+td{padding:8px 10px}
+.btn,.crbtn{background:linear-gradient(120deg,var(--mc),var(--mc2));border-radius:999px;font-weight:600;box-shadow:0 4px 10px -4px var(--mc);transition:transform .12s,box-shadow .12s}
+.btn:hover,.crbtn:hover{background:linear-gradient(120deg,var(--mc),var(--mc2));transform:translateY(-1px);box-shadow:0 7px 14px -5px var(--mc)}
+.btn.sec{background:#fff;color:var(--mc);border:1.5px solid var(--mc2);box-shadow:none}
+.btn.sec:hover{background:var(--mcl)}
+.btn.del{border-radius:999px}
+.crbtn{background:linear-gradient(120deg,#2767b0,#3fb3f5)}
+input,select,textarea{border-radius:12px;border:1.5px solid #cfdcf0}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--mc2);box-shadow:0 0 0 3px var(--mcl)}
+.tabs button{border-radius:999px}
+.note,.hint{border-radius:14px}
+.av{background:linear-gradient(135deg,#2767b0,#a98bfa)!important}
+.fly,.crmenu,.pdd .menu{border-radius:16px!important;box-shadow:0 14px 34px rgba(20,30,80,.22)!important}
+@keyframes subir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.main>.card,.main>.tw,.main>.grid,.main>.tabs,.main>.stabs{animation:subir .35s ease both}
+@media(max-width:700px){.mico{display:none}.top{padding:14px 16px;border-radius:16px}.top h2{font-size:21px}}
+@media print{.top:before,.top:after{display:none}.top{background:none!important;color:#000;box-shadow:none}.top h2,.top .crumb,.top .emp{color:#000}}
 </style>
 </head>
 <body>
@@ -427,7 +485,7 @@ function render(){applyPar();
   const cm=modOf();
   const stabs=cm&&cm.items?`<div class="stabs">${cm.items.map(x=>`<button class="${leafOn(x[0])?'on':''}" onclick="go('${x[0]}')">${x[1]}</button>`).join('')}</div>`:'';
   const side=`<div class="rl" title="Volver al portal" onclick="go('portal')"><i>←</i><span>Portal</span></div><hr>`+MENU.filter(m=>canMenu(m.id)).map(m=>{const on=cm&&cm.id===m.id,open=openM===m.id;
-    return `<div class="rl ${on?'on':''} ${open?'op':''}" title="${m.n}" onclick="event.stopPropagation();${m.v?`go('${m.v}')`:`openM=${open?'null':`'${m.id}'`};crOpen=false;pdOpen=false;render()`}"><i>${m.i}</i><span>${m.n}</span></div>`}).join('');
+    return `<div data-m="${m.id}" class="rl ${on?'on':''} ${open?'op':''}" title="${m.n}" onclick="event.stopPropagation();${m.v?`go('${m.v}')`:`openM=${open?'null':`'${m.id}'`};crOpen=false;pdOpen=false;render()`}"><i>${m.i}</i><span>${m.n}</span></div>`}).join('');
   const fm=openM?MENU.find(m=>m.id===openM):null;
   const fly=fm&&fm.items?`<div class="fly" onclick="event.stopPropagation()"><h5>${fm.n}</h5>${fm.items.map(x=>`<div class="${leafOn(x[0])?'on':''}" onclick="go('${x[0]}')">${x[1]}</div>`).join('')}</div>`:'';
   const crear=`<div class="crmenu" onclick="event.stopPropagation()">
@@ -445,8 +503,8 @@ function render(){applyPar();
   <div class="pdd"><button onclick="event.stopPropagation();pdOpen=pdOpen==='a'?false:'a';crOpen=false;render()">Ayuda ▾</button>${ayuda}</div>
   <span class="ib" title="Configuración" onclick="go('config')">⚙</span>
   <div class="pdd"><span class="av" onclick="event.stopPropagation();pdOpen=pdOpen==='u'?false:'u';crOpen=false;render()">${esc(ini)}</span>${usr}</div></div></div>
-  <div class="wrap" onclick="if(openM||crOpen||pdOpen){openM=null;crOpen=false;pdOpen=false;render()}"><div class="side">${side}</div>${fly}
-  <div class="main"><div class="top"><div><div class="crumb">${cm?cm.n:''} ${view!=='inicio'?'› <b>'+ttl+'</b>':''}</div><h2>${cm&&cm.items?cm.n:ttl}</h2><div class="emp">${S.empresa.nombre?esc(S.empresa.nombre)+' · NIT '+esc(S.empresa.nit):'Empresa sin configurar'} · Empresa ${U.emp}</div></div></div>${stabs}${guideBox()}${body}</div></div>`;
+  <div class="wrap" data-mod="${cm?cm.id:'ini'}" onclick="if(openM||crOpen||pdOpen){openM=null;crOpen=false;pdOpen=false;render()}"><div class="side">${side}</div>${fly}
+  <div class="main"><div class="top"><span class="mico">${cm?cm.i:'⌂'}</span><div><div class="crumb">${cm?cm.n:''} ${view!=='inicio'?'› <b>'+ttl+'</b>':''}</div><h2>${cm&&cm.items?cm.n:ttl}</h2><div class="emp">${S.empresa.nombre?esc(S.empresa.nombre)+' · NIT '+esc(S.empresa.nit):'Empresa sin configurar'} · Empresa ${U.emp}</div></div></div>${stabs}${guideBox()}${body}</div></div>`;
 }
 let srOpen=false;
 let pdOpen=false;
