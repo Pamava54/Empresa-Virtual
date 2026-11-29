@@ -81,7 +81,7 @@ function nomina(n){
  const S=empl.reduce((s,e)=>s+e.sal,0),A=empl.reduce((s,e)=>s+e.aux,0),DEV=S+A;
  const salud=empl.reduce((s,e)=>s+e.salud,0),pen=empl.reduce((s,e)=>s+e.pen,0),neto=DEV-salud-pen;
  const penE=rd(S*FISC.pensionE),arl=rd(S*FISC.arl),caja=rd(S*FISC.caja);
- const ces=rd(DEV*FISC.ces),intc=rd(ces*FISC.intCes),prima=rd(DEV*FISC.prima),vac=rd(S*FISC.vac);
+ const ces=rd(DEV*FISC.ces),intc=rd(DEV*FISC.intCes),prima=rd(DEV*FISC.prima),vac=rd(S*FISC.vac);
  const pila=salud+pen+penE+arl+caja;
  const as=[
   {id:"caus",t:"Causación de la nómina del mes",desc:"Se reconoce el gasto de sueldos y auxilio de transporte, lo descontado a los trabajadores (salud y pensión) y lo que queda por pagarles.",

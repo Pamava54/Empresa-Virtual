@@ -31,8 +31,9 @@ function vGuia(){
  <tr><td><b>Descuentos al trabajador</b></td><td>Salud 4 % y pensión 4 %, calculados sobre el <b>sueldo</b> (sin auxilio)</td></tr>
  <tr><td><b>Neto a pagar</b></td><td>Total devengado − salud − pensión</td></tr>
  <tr><td><b>Aportes del empleador</b></td><td>Pensión 12 %, ARL (riesgo I) 0,522 % y caja de compensación 4 %, sobre los sueldos. Salud (8,5 %), SENA e ICBF: la empresa está <b>exonerada</b> por ser sociedad y pagar menos de 10 salarios mínimos por trabajador.</td></tr>
- <tr><td><b>Prestaciones sociales</b></td><td>Cesantías 8,33 % y prima 8,33 % (sobre sueldo + auxilio); intereses sobre cesantías 1 % mensual del valor de las cesantías; vacaciones 4,17 % (sobre el sueldo)</td></tr></tbody></table></div>
+ <tr><td><b>Prestaciones sociales</b></td><td>Cesantías 8,33 % y prima 8,33 % (sobre sueldo + auxilio); intereses sobre cesantías 1 % mensual de sueldo + auxilio (equivale al 12 % anual de las cesantías); vacaciones 4,17 % (sobre el sueldo)</td></tr></tbody></table></div>
  <p class="sm mu">Los empleados de este ejercicio ganan menos de 4 salarios mínimos y no llegan a la base de retención en la fuente por salarios. Valores legales de 2026; confírmalos siempre con la norma vigente. Redondea al peso; en los totales se acepta una diferencia de hasta $${TOL} por redondeo.</p></div>
+ <p class="sm mu"><b>Para practicar en el simulador:</b> los tres empleados de tu empresa ya están creados en el módulo Empleados; en el módulo Nómina liquida el mes y compara con tus cálculos de esta estación.</p>
  <div class="card"><h3>Cómo trabajar esta estación</h3>
  <ol><li><b>Liquidación</b>: calcula el auxilio, el devengado, los descuentos y el neto de cada empleado.</li>
  <li><b>Aportes y prestaciones</b>: calcula lo que le cuesta a la empresa además del sueldo.</li>
@@ -52,7 +53,7 @@ const DEFS={
    fields:[{k:"TD",lab:"Total devengado",exp:()=>NM.DEV},{k:"TS",lab:"Total salud + pensión descontados",exp:()=>NM.salud+NM.pen},{k:"TN",lab:"Total neto a pagar",exp:()=>NM.neto}]}])},
  apo:{tipo:"form",
   intro:"Con los totales de la liquidación, calcula lo que la empresa debe pagar además del sueldo.",
-  pista:"Aportes: pensión 12 %, ARL 0,522 % y caja 4 %, sobre el total de sueldos. Cesantías y prima: 8,33 % de sueldos + auxilio. Intereses: 1 % de las cesantías. Vacaciones: 4,17 % de los sueldos.",
+  pista:"Aportes: pensión 12 %, ARL 0,522 % y caja 4 %, sobre el total de sueldos. Cesantías y prima: 8,33 % de sueldos + auxilio. Intereses: 1 % de sueldos + auxilio. Vacaciones: 4,17 % de los sueldos.",
   okMsg:()=>"¡Correcto! Aportes del empleador "+fmt(NM.penE+NM.arl+NM.caja)+" y prestaciones del mes "+fmt(NM.ces+NM.intc+NM.prima+NM.vac)+".",
   groups:()=>[{titulo:"Aportes del empleador",info:"Total de sueldos: <b>"+fmt(NM.S)+"</b> (base de los aportes, sin auxilio)",
    fields:[{k:"pe",lab:"Pensión 12 %",exp:()=>NM.penE,tol:TOL},{k:"arl",lab:"ARL 0,522 %",exp:()=>NM.arl,tol:TOL},{k:"cj",lab:"Caja de compensación 4 %",exp:()=>NM.caja,tol:TOL}]},

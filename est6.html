@@ -16,6 +16,7 @@
 <div id="app"></div>
 <script src="core.js"></script>
 <script src="mes.js"></script>
+<script src="fisc.js"></script>
 <script src="evdata.js"></script>
 <script>
 /* =====================================================================
@@ -121,7 +122,7 @@ function misionHecho(h){
   doc="Compras y gastos → <b>Documento de gasto</b>";datos=`Tercero <b>${who}</b> · Cuenta de gasto <b>${cta} ${PUC[cta]}</b> · Valor base <b>${fmt(lineaAs(h,cta))}</b> · Sin IVA · Contado, medio ${h.k==="utiles"?"Caja (efectivo)":"Bancos"}`;}
  else if(h.k==="consig"){doc="Contabilidad → <b>Movimiento bancario</b>";datos=`Tipo <b>Consignación</b> · Cuenta corriente (111005) · Valor <b>${fmt(lineaAs(h,"111005"))}</b>`;}
  else if(h.k==="pagoProv"){doc="Compras y gastos → <b>Comprobante de egreso</b>";datos=`Proveedor <b>${esc(parte(h,"Pagado a"))}</b> · Medio Bancos · Valor <b>${fmt(lineaAs(h,"111005"))}</b>`;}
- else if(h.k==="equipo"){doc="Contabilidad → <b>Compra de activo fijo</b>";datos=`Proveedor <b>${esc(parte(h,"Proveedor"))}</b> · Categoría Equipo de cómputo · Valor base <b>${fmt(lineaAs(h,"152805"))}</b> · IVA 19% · A crédito · Vida útil 60 meses`;}
+ else if(h.k==="equipo"){doc="Contabilidad → <b>Compra de activo fijo</b>";datos=`Proveedor <b>${esc(parte(h,"Proveedor"))}</b> · Categoría Equipo de cómputo · Valor base <b>${fmt(lineaAs(h,"152805"))}</b> · IVA 19% · A crédito · Vida útil ${cierre(EMP.n).meses} meses`;}
  else if(h.k==="nomina"){doc="Contabilidad → <b>Comprobante contable</b>";datos=`Debe Sueldos (510506) ${fmt(lineaAs(h,"510506"))} · Haber Bancos (111005) ${fmt(lineaAs(h,"111005"))}`;}
  else if(h.k==="cobro1"||h.k==="cobro2"){doc="Ventas → <b>Recibo de caja</b>";datos=`Cliente <b>${esc(parte(h,"Recibido de"))}</b> · Medio ${h.k==="cobro1"?"Bancos":"Caja (efectivo)"} · Valor <b>${fmt(h.vals?h.vals.valor||lineaAs(h,h.k==="cobro1"?"111005":"110505"):0)}</b>`;}
  else if(h.k==="costo"){doc="Automático";datos=`No lo creas: el simulador calcula el costo de ventas al facturar cada venta (promedio ponderado).`;}
