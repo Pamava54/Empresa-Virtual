@@ -264,6 +264,17 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--mc2);box-sh
 @keyframes subir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .main>.card,.main>.tw,.main>.grid,.main>.tabs,.main>.stabs{animation:subir .35s ease both}
 @media(max-width:700px){.mico{display:none}.top{padding:14px 16px;border-radius:16px}.top h2{font-size:21px}}
+
+.wgrid>div:nth-child(10n+1){--c1:#2563eb;--c2:#60a5fa}.wgrid>div:nth-child(10n+2){--c1:#ea580c;--c2:#fbbf24}.wgrid>div:nth-child(10n+3){--c1:#dc2626;--c2:#fb7185}
+.wgrid>div:nth-child(10n+4){--c1:#0d9488;--c2:#2dd4bf}.wgrid>div:nth-child(10n+5){--c1:#7c3aed;--c2:#a78bfa}.wgrid>div:nth-child(10n+6){--c1:#0891b2;--c2:#38bdf8}
+.wgrid>div:nth-child(10n+7){--c1:#16a34a;--c2:#4ade80}.wgrid>div:nth-child(10n+8){--c1:#db2777;--c2:#f472b6}.wgrid>div:nth-child(10n+9){--c1:#4338ca;--c2:#818cf8}.wgrid>div:nth-child(10n+10){--c1:#9333ea;--c2:#e879f9}
+.wgrid>div{background:#fff;border:0!important;border-radius:20px!important;box-shadow:0 8px 20px rgba(40,50,120,.1);transition:transform .15s,box-shadow .15s}
+.wgrid>div:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 14px 26px -8px var(--c1)!important}
+.wgrid>div i{background:linear-gradient(135deg,var(--c1),var(--c2))!important;color:#fff!important;width:52px!important;height:52px!important;line-height:52px!important;border-radius:18px!important;font-size:24px!important;box-shadow:0 8px 16px -6px var(--c1)}
+.wcard{background:transparent!important;box-shadow:none!important;border:0!important}
+.wcard>h3{background:#fff;border-radius:18px;padding:16px 20px!important;box-shadow:0 6px 16px rgba(40,50,120,.08);border-left:8px solid var(--mc)}
+.qa div{border:0;border-radius:18px;box-shadow:0 6px 16px rgba(40,50,120,.09)}
+.qa div i{background:linear-gradient(135deg,var(--mc),var(--mc2))!important;color:#fff!important;border-radius:14px!important}
 @media print{.top:before,.top:after{display:none}.top{background:none!important;color:#000;box-shadow:none}.top h2,.top .crumb,.top .emp{color:#000}}
 </style>
 </head>
